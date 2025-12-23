@@ -1,0 +1,56 @@
+--TRUNCATE TABLE DailyStock
+TRUNCATE TABLE FactoryStockPosition
+TRUNCATE TABLE FactoryToDepotTransfer
+TRUNCATE TABLE FactoryToDepotTransferDetail
+TRUNCATE TABLE FinishGoodsInDetailTemp
+--TRUNCATE TABLE FinishGoodsStockPosition
+TRUNCATE TABLE ItemSales
+TRUNCATE TABLE ItemSalesDetails
+TRUNCATE TABLE ItemSalesReturn
+TRUNCATE TABLE ItemSalesReturnDetails
+TRUNCATE TABLE ReplacementDeliverToCustomer
+TRUNCATE TABLE ReplacementReceiveFromCustomer
+TRUNCATE TABLE ReplacementReceiveFromSupplier
+TRUNCATE TABLE ReplacementSendToSupplier
+--TRUNCATE TABLE Stock
+TRUNCATE TABLE StorePurchase
+TRUNCATE TABLE StorePurchaseDetailes
+TRUNCATE TABLE StorePurchaseExpence
+TRUNCATE TABLE StorePurchaseExpenceDetail
+TRUNCATE TABLE StorePurchaseItemSerialTemp
+TRUNCATE TABLE StorePurchaseItemSerial
+TRUNCATE TABLE StorePurchaseDetailesHistory
+TRUNCATE TABLE StorePurchaseDetailesTemp
+TRUNCATE TABLE StorePurchaseHistory
+TRUNCATE TABLE StorePurchaseTemp
+--TRUNCATE TABLE StoreStock
+TRUNCATE TABLE SubFinishGoodsIn
+TRUNCATE TABLE SubFinishGoodsInDetail
+--TRUNCATE TABLE SubFinishGoodsStockPosition
+--TRUNCATE TABLE SubFinishItemStock
+TRUNCATE TABLE tbl_DailyTransaction
+TRUNCATE TABLE Voucher
+TRUNCATE TABLE VoucherDetails
+-- ================
+--TRUNCATE TABLE RawItemStock
+TRUNCATE TABLE RawStockPosition
+TRUNCATE TABLE RawMaterialPurchase
+TRUNCATE TABLE RawMaterialPurchasedetail
+TRUNCATE TABLE RawMaterialPurchaseExpenseDetail
+TRUNCATE TABLE RawMaterialPurchaseExpense
+-- ===================
+TRUNCATE TABLE TransferToFactory
+TRUNCATE TABLE TransferToFactoryDetail
+--TRUNCATE TABLE FactoryStock
+--================
+TRUNCATE TABLE FinishGoodsIn
+TRUNCATE TABLE FinishGoodsInItemSerial
+TRUNCATE TABLE FinishGoodsInDetail
+TRUNCATE TABLE OtherCostForFinishGoodsIn
+TRUNCATE TABLE OtherCost
+TRUNCATE TABLE Purchase
+TRUNCATE TABLE PurchaseDetailes_Lc
+--TRUNCATE TABLE ItemStock
+
+truncate Table SubFinishGoodInRawItemConsumption
+truncate Table FinishGoodInRawItemConsumption
